@@ -1,2 +1,14 @@
 # lego_tdrs
 A Lego My-Own-Creation (MOC) of a NASA TDRS satellite (2nd or 3rd gen)
+[[TDRS_LEGO_3.png]]
+
+# LDraw Lego Model
+The lego model was designed in LeoCAD and is available here as a LDraw file (.ldr).
+
+# Blender File and OBJ
+The Blender file contains an exported OBJ of the lego model alongside a 3D model of the TDRS satellite from NASA: https://science.nasa.gov/3d-resources/tracking-and-data-relay-satellites-tdrs-d/
+
+# CSV Bill of Materials
+The TDRS_LEGO.csv file can be uploaded to the Lego Pick-a-brick site to order all of the parts involved.
+
+# Instructions

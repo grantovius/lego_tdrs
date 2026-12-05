@@ -10,5 +10,6 @@ The Blender file contains an exported OBJ of the lego model alongside a 3D model
 
 # CSV Bill of Materials
 The TDRS_LEGO.csv file can be uploaded to the Lego Pick-a-brick site to order all of the parts involved.
+![](Pickabrick_screenshot.png)
 
 # Instructions

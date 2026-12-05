@@ -14,4 +14,4 @@ The total comes out to $6.98 as of this writing.
 ![](Pickabrick_screenshot.png)
 
 # Instructions
-![](/Instructions/TDRS_LEGO_Instructions.md)
+![Instructions file provided here](/Instructions/TDRS_LEGO_Instructions.md)

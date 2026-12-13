@@ -11,7 +11,15 @@ The Blender file contains an exported OBJ of the lego model alongside a 3D model
 # CSV Bill of Materials
 The TDRS_LEGO.csv file can be uploaded to the Lego Pick-a-brick site to order all of the parts involved.
 The total comes out to $6.98 as of this writing.
+![](Pickabrick_screenshot2.png)
 ![](Pickabrick_screenshot.png)
+
+# Decals
+The following files can be used to print out decals of the multi-access phased array antennas and thruster.
+- TDRS_Patchantenna_texture.png
+- TDRS_Thruster_texture.svg
+- TDRS_Lego_Stickers.svg
+
 
 # Instructions
 ![Instructions file provided here](/Instructions/TDRS_LEGO_Instructions.md)
